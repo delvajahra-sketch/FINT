@@ -17,8 +17,8 @@
 <script>
 // KONFIGURASI: isi dengan Project URL dan anon/public key dari Supabase.
 // Jangan pernah memasukkan service_role key ke browser.
-const SUPABASE_URL = "GANTI_DENGAN_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "GANTI_DENGAN_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://xztvtthwiofbofkiunfm.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_m4X_gpKQBKEC1FWVpVWWdA_Xy8nvImC";
 let supabaseClient = null, currentUser = null, saveTimer = null, loadingCloud = false;
 const cloudReady = () => !!(window.supabase && SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('GANTI_') && SUPABASE_ANON_KEY && !SUPABASE_ANON_KEY.includes('GANTI_'));
 function setCloudStatus(msg){const el=document.getElementById('cloudStatus');if(el)el.textContent=msg;}
